@@ -1,0 +1,11 @@
+NetWatcher - Rapport réseau
+Date : 2026-02-25 13:06:17
+
+Etat des équipements :
+
+rb5009 (192.168.1.1) : UP
+crs-mikrotik (192.168.1.2) : DOWN
+cisco-catalyst-2960-X (192.168.1.10) : DOWN
+nas-qnap (192.168.1.11) : UP
+
+Résumé : 2 UP / 2 DOWN
