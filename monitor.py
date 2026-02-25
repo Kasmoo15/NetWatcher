@@ -10,7 +10,6 @@ def ping(ip):
 
         output = result.stdout.lower()
 
-        # vrai succès uniquement si TTL présent
         if "ttl=" in output:
             return True
         else:
